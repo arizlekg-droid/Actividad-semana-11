@@ -1,0 +1,21 @@
+1. Entidad: Miembro de la comunidad
+
+Campos principales:
+- miembro_id
+- rol en la comunidad
+- grupo comunitario
+- proyectos asignados
+
+Propósito:
+Registrar la participación de los miembros dentro de la comunidad, en el cual se identifica el rol que desempeñan, el grupo al que pertenecen y los proyectos en los que colaboran para facilitar la organización y el seguimiento de las actividades pertinentes. 
+
+2. Entidad: Proyecto comunitario
+
+Campos principales:
+- proyecto_id
+- titulo
+- objetivos
+- estado
+
+Propósito:
+Registrar y guardar la información de los proyectos comunitarios, permitiendo organizar, seguir su desarrollo y controlar su estado y objetivos.

@@ -1,0 +1,10 @@
+Una plataforma tecnológica que promueve la participación ciudadana debe contar con base de datos, autenticación de usuarios y protección de la información porque estos 
+tres elementos son los que garantizan que el proceso participativo sea seguro, confiable y transparente, lo cual, conlleva que los ciudadanos participen activamente.
+De esta manera, la base de datos permite almacenar y organizar las propuestas, opiniones y solicitudes ciudadanas, conservando el historial de qué se propuso, cuándo y 
+quién participó. Además, la autenticación de usuarios es igual de importante porque garantiza que cada persona participe una sola vez y no acceda a contenidos restringidos, 
+verificando que solo ciudadanos elegibles puedan acceder a ella. También, la protección de datos no autorizados, debido a que resguarda los datos personales sensibles con 
+normativas, previniendo filtraciones que expongan a los ciudadanos a riesgos. 
+En conclusión, una plataforma de participación ciudadana necesita estos tres aspectos porque cada uno cumple una función que los otros no pueden reemplazar. La base de datos 
+guarda toda la información para que no se pierda y se pueda revisar después, la autenticación asegura que cada persona participe de forma justa y la protección de datos cuida 
+la información personal de los ciudadanos para que nadie la use mal o la filtre. Consecuentemente, el ambiente de participación se vuelve más seguro y confiable y cada persona 
+se motiva a participar más, sabiendo que su opinión cuenta y es útil en la comunidad.

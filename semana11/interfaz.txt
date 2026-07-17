@@ -1,0 +1,3 @@
+La interfaz tendrá una sección dentro del formulario para registrar la causa, el cuál contará con los ítems de título, fecha de registro, descripción, persona que registra y su rol en la comunidad. 
+Dentro de la plataforma cada causa tendrá un botón de apoyar causa, el cual permitirá a los usuarios brindar su apoyo de forma rápida y eficiente. Además, mostrará cuántas personas han apoyado a la causa y qué han hecho en cada participación.
+También, cada persona que tenga acceso a la plataforma puede ver que causas disponibles hay para participar y cuáles ya se han resuelto. 
